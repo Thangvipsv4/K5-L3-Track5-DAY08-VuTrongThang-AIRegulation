@@ -1,34 +1,36 @@
 # TEAM · Track 5 · Day 08
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo ma trận nghĩa vụ của chúng tôi**
+- **Tên nhóm** VuTrongThang (cá nhân)
+- **Lớp** L3-Track 5
+- **Đọc chéo ma trận nghĩa vụ** Chưa có thông tin xác nhận về người hoặc nhóm đọc chéo.
 
 ## Thành viên
 
-Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi phần việc ở Lab 8 và capstone vào cột Phân công.
-
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | Thangvipsv4 | | | Đọc tình huống, đối chiếu căn cứ, thực hiện Lab 8 và Capstone, chạy kiểm tra. |
 
-## Vai trong ba chu trình và Lab 8
-
-Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdown), **Người đọc** (đọc to thẻ tình huống, đối chiếu tóm tắt luật, giữ giờ), **Người chạy** (chạy script, ghi kết quả vào `ngay-08/lab-8.md`).
+## Phân công dự kiến theo chu trình
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · EU AI Act | | | |
-| Chu trình 2 · Luật AI Việt Nam | | | |
-| Chu trình 3 · NIST AI RMF | | | |
-| Lab 8 | | | |
+| Chu trình 1 · EU AI Act | Thangvipsv4 | Thangvipsv4 | Thangvipsv4 |
+| Chu trình 2 · Luật AI Việt Nam | Thangvipsv4 | Thangvipsv4 | Thangvipsv4 |
+| Chu trình 3 · NIST AI RMF | Thangvipsv4 | Thangvipsv4 | Thangvipsv4 |
+| Lab 8 | Thangvipsv4 | Thangvipsv4 | Thangvipsv4 |
 
 ## INDIVIDUAL
 
-Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
+### @Thangvipsv4
 
-### @ten-github
+- Việc đã làm ở CP0 cùng mentor là đối chiếu môi trường Python, nhánh Git, remote và nguồn dữ liệu Ngày 7.
+- Kết quả rút ra ở CP0 là thông báo “Sẵn sàng” của check_setup.py xác nhận môi trường chạy được các script. Chất lượng bài làm được đánh giá ở từng checkpoint.
 
-- Việc đã làm:
-- Điều học được:
+## Điểm hành chính chờ xác nhận
+
+- Quy ước của giảng viên về nộp bài cá nhân và cách bố trí đọc chéo.
+- Việc dùng tên fork hiện tại khi nộp LMS vì tên này khác mẫu trong SUBMISSION.md.
+
+## Nguồn dùng ở CP5
+
+Khi làm Capstone, dùng danh mục riêng Day 07 gồm 15 mục, trong đó có 11 hệ thống AI, và kế thừa các mục đã hoàn thành trong Charter Day 07. Việc chuyển các tài liệu này sang repo Day 08 dành cho CP5.
